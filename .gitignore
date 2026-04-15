@@ -1,0 +1,28 @@
+# 排除內嵌的 xv6-riscv 專案
+xv6-riscv/
+
+# 編譯輸出
+build/
+riscv64-emu
+riscv64-emu-difftest
+
+# 測試執行檔
+test_*
+demo.sh
+
+# 臨時文件
+*.o
+*.d
+*.asm
+*.sym
+*.bin
+
+# 編輯器文件
+.vscode/
+.idea/
+*.swp
+*~
+
+# 系統文件
+.DS_Store
+Thumbs.db
